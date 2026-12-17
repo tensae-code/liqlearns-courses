@@ -1,0 +1,76 @@
+{
+  "title": "Perimeter and Area",
+  "parts": [
+    {
+      "title": "Measure around",
+      "steps": [
+        {
+          "title": "Before perimeter: Measure a side",
+          "guide": "Put one end of a pencil at the zero mark on a ruler. Notice the number and the unit at the other end. For this lesson, keep all lengths in the same unit.",
+          "prompt": "Draw a line from the 2 cm mark to the 7 cm mark. How long is the line?",
+          "hint": "The line didn't start at zero. Count the spaces between the two marks.",
+          "level": "Warm-up"
+        },
+        {
+          "title": "Perimeter: Follow the edge",
+          "guide": "Trace the edge of a book with your finger until you get back to where you started. That whole trip is its perimeter. To find it, add the length of every edge once.",
+          "prompt": "A rectangle is 7 cm long and 4 cm wide. If you walked all the way around it, how far would you go?",
+          "hint": "Sketch the rectangle and label all four sides. Opposite sides match. Write the four lengths in the order you'd walk them.",
+          "level": "Build"
+        },
+        {
+          "title": "Perimeter: Find a missing side",
+          "guide": "Sometimes you know the perimeter but not every side. Start with the whole trip. Take away the parts you already know.",
+          "prompt": "A triangle's perimeter is 21 cm. Two sides are 6 cm and 8 cm. How long is the third side?",
+          "hint": "Add the two known sides. How much is still needed to reach 21 cm?",
+          "level": "Stretch"
+        }
+      ]
+    },
+    {
+      "title": "Cover the inside",
+      "steps": [
+        {
+          "title": "Before area: Count the squares",
+          "guide": "Area measures the space inside a shape. Imagine covering it with tiles, with no gaps or overlaps. A tile that's 1 cm long and 1 cm wide covers one square centimetre.",
+          "prompt": "Draw a rectangle that is 5 little squares across and 3 rows tall. How many squares cover the inside?",
+          "hint": "Count one row first. Every row has the same number of squares. Use that to count the rest.",
+          "level": "Warm-up"
+        },
+        {
+          "title": "Area: Build the shortcut",
+          "guide": "Instead of counting every square, multiply the number of squares in one row by the number of rows. For a rectangle, that's length times width. A square works the same way.",
+          "prompt": "A rectangle has an area of 28 square centimetres and is 7 cm long. How wide is it?",
+          "hint": "Draw one row of 7 squares. How many equal rows would make the whole area?",
+          "level": "Build"
+        },
+        {
+          "title": "Triangles: Find the right height",
+          "guide": "Cut a rectangle along a diagonal to see two equal triangles. The triangle's area is half the base times the height. The height meets the base at a right angle, even when you have to extend the base.",
+          "prompt": "A triangle has a base of 8 cm, a straight-up height of 5 cm, and a slanted side of 6 cm. What is its area?",
+          "hint": "Use the length that meets the base at a right angle, not the slanted side. First find the area before halving it.",
+          "level": "Build"
+        }
+      ]
+    },
+    {
+      "title": "Combine and compare",
+      "steps": [
+        {
+          "title": "Stretch: Rearrange a shape",
+          "guide": "A parallelogram can turn into a rectangle if you move the triangular piece from one end to the other. Its area is base times height. Two matching trapeziums can also fit into one parallelogram; each trapezium is half of that shape.",
+          "prompt": "A trapezium has parallel sides of 4 cm and 8 cm. The gap between them is 3 cm at a right angle. What is its area?",
+          "hint": "Draw two copies flipped together. The long base of the new shape uses one short side and one long side. How much of that shape is just one copy?",
+          "level": "Stretch"
+        },
+        {
+          "title": "Stretch: Split and compare",
+          "guide": "For an L-shape, draw a line to split it into rectangles that don't overlap. Add their areas. For a perimeter, trace only the outside; the line you drew inside isn't an outside edge.",
+          "prompt": "Compare a 2 cm by 6 cm rectangle with a 3 cm by 4 cm rectangle. Do they use the same amount of tile? Would they need the same length of fence?",
+          "hint": "For each rectangle, make two separate calculations: one for the covering and one for the edge. Keep the units different.",
+          "level": "Stretch"
+        }
+      ]
+    }
+  ]
+}
